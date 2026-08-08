@@ -1,0 +1,16 @@
+# Environment & Local Configurations
+.env
+.env.local
+.env.*.local
+
+# Server & Uploads
+/uploads/
+/cache/
+/logs/
+
+# Operating System & IDE Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
